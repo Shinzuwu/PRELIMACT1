@@ -1,0 +1,46 @@
+.buy-btn {
+  background-color: #28a745;
+  color: white;
+  border: 2px solid #1e7e34; /* <-- line mark (border) */
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.buy-btn:hover {
+  background-color: #218838;
+  border-color: #c7dacb; /* darker border on hover */
+}
+
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #82df82 ;  
+  
+}
+
+
+
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); 
+  gap: 20px;           /* space between cards */
+  justify-items: center; /* center each card in its grid cell */
+  padding: 20px;
+}
+
+.card {
+  width: 220px;        /* fixed card size */
+  text-align: center;  /* center text */
+}
+
+.card img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;   /* makes images uniform */
+  border-radius: 8px;  /* optional */
+}
